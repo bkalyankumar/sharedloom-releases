@@ -1,0 +1,24 @@
+name: Something is wrong
+description: The app, the install or the command line tool does not work as expected.
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Sharedloom version
+      description: Settings → About in the app, or `sharedloom --version`.
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Computer
+      options: [Mac (Apple Silicon), Mac (Intel), Windows, Linux]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what you expected
+      description: Leave out keys, passwords and private project content.
+    validations:
+      required: true
